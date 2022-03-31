@@ -13,6 +13,34 @@ Hice este paquete! https://www.npmjs.com/package/liltanie-time
 Usando get-time podés saber el día, mes y hora. Además en ciertas situaciones aparece una frase especial. Es solo una mini práctica, pero me hacía ilusión.
 
 
+¿Para qué se usa el comando 'npm init -y'?
+Para crear un archivo de configuracion vacio
+
+
+LISTAR TODOS LOS PAQUETES:
+npm list --all
+
+
+
+Cuál es el comando que nos permite ver una auditoría en formato json?
+npm audit --json
+
+¿Cuál es el comando que nos permite publicar un paquete en npmjs.com?
+npm publish
+o
+npm publish --access=public
+
+
+INVESTIGAR DE NPM UNPUBLISH
+
+¿Para qué nos sirve el flag --save?
+Instala y agrega a las dependencias del archivo package.json
+
+
+
+
+
+
 
 
 You can use git stash.
