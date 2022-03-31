@@ -32,13 +32,28 @@ Tutorial: https://www.atlassian.com/git/tutorials/saving-changes/git-stash#stash
 
 
 
+VER TODO EL OUTPUT CUANDO USAMOS UN COMANDO NPM:  --d
+npm run build --d
 
 
+SETEAR USUARIO:
+npm set init.author.name "example_user"
+
+LISTAR DEPENDENCIAS GLOBALES INTALADAS:
+ npm list -g --depth 0
+
+
+Instalar ultima version de un paquete:
+npm install json-server@latest
+
+
+INSTALAR UNA DEPENDENCIA GLOBAL:
+npm install -g nodemon
 
 
 
 In addition, there are the complementary options --save-dev and --save-optional which save the package under devDependencies and optionalDependencies, respectively. This is useful when installing development-only packages, like grunt or your testing library.
-
+ 
 It won't do anything if you don't have a package.json file. Start by running npm init to create one. Then calls to npm install --save or npm install --save-dev or npm install --save-optional will update the package.json to list your dependencies.
 
 
