@@ -1,3 +1,7 @@
+
+![PNG](https://user-images.githubusercontent.com/51006648/196262035-eadf9efc-5bcc-4f7d-85aa-5ac17d7e6582.png)
+
+
 **Welcome to the npm-curso wiki!**
 
 Hola, quiero compartir contigo lo que he aprendido acerca de esta interesante herramienta
